@@ -1,0 +1,5 @@
+readme-path = "README.md"
+line-terminator = "lf"
+
+[intralinks]
+strip-links = true

@@ -1,0 +1,21 @@
+[package]
+name = "c64-cartridge"
+description = "Parser for the C64 cartridge format (*.crt)"
+version = "0.5.0"
+keywords = ["c64", "no_std", "parser"]
+categories = ["data-structures", "encoding", "no-std", "parser-implementations"]
+edition = "2021"
+rust-version = "1.83"
+license = "MIT"
+
+[dependencies]
+yael = "1.1"
+
+[features]
+default = ["alloc"]
+alloc = []
+
+[package.metadata.docs.rs]
+all-features = true
+# enable unstable features in the documentation
+rustdoc-args = ["--cfg", "docsrs"]
